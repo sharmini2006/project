@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Arun",
+    "course": "BCA"
+  },
+  {
+    "id": 2,
+    "name": "Divya",
+    "course": "BSc IT"
+  },
+  {
+    "id": 3,
+    "name": "Kavi",
+    "course": "BCom"
+  }
+]
